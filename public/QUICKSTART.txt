@@ -1,0 +1,7 @@
+TRADINGVIEW SETUP
+1. Open the dashboard and use the TradingView indicator link, or open /tradingview-indicator.pine.
+2. Copy the full Pine Script source.
+3. In TradingView open Pine Editor, paste the script, Save, then Add to chart.
+4. Start on BTCUSDT and a lower timeframe such as 5m or 15m. Set the toggles in indicator settings.
+
+The script uses previous completed daily candle wick high/low and midpoint. FVG is the three-candle imbalance. Swing breaks are pivot-based; order blocks are approximate last-opposite-candle candidates. Signals are alerts for review, not trade instructions.
