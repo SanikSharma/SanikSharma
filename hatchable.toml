@@ -1,0 +1,3 @@
+[ai]
+required = true
+description = "AI-assisted trading chart analysis and extraction of user-provided strategy notes or screenshots. Configure a supported AI provider key in project Setup if platform AI credits are unavailable."
